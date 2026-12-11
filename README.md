@@ -1,4 +1,4 @@
-# My-Daily-Chores
+# ATM
 
 ## Description
 This program is a simple ATM exercise for keeping track of how much money you deposite and withdraw from your personal account.
