@@ -1,7 +1,7 @@
 # My-Daily-Chores
 
 ## Description
-This program is a simple ATM exercise for keeping track of how much money you deposite and withdraw from your personal account. (in this case Migo's)
+This program is a simple ATM exercise for keeping track of how much money you deposite and withdraw from your personal account.
 
 ## How to run
 Download the files to a directory on your computer and open the index.html file into you web browswer. Practice depositing money and withdrawing it and allow the program to keep track. 
@@ -12,7 +12,7 @@ Update the interface to where it looks like a real ATM console. Or set it so tha
 ## Licence Info
 MIT License
 
-Copyright (c) 2021 Michael Joseph Gaultney
+Copyright (c) 2021 mjgaultney
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
